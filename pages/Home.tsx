@@ -11,9 +11,9 @@ const Home: React.FC = () => {
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://i.pinimg.com/1200x/d9/26/9a/d9269a03a0e2b5a4d20dda51f38f56e8.jpg" 
-            alt="Hero Background" 
-            className="w-full h-full object-cover scale-105"
+            src="/hero-wedding.jpg" 
+            alt="Bride and groom at a candle-lit wedding reception" 
+            className="w-full h-full object-cover object-center scale-105"
           />
           <div className="absolute inset-0 bg-black/45"></div>
         </div>
@@ -37,12 +37,7 @@ const Home: React.FC = () => {
             </Link>
           </div>
         </div>
-        
-        <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
-          <div className="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center pt-2">
-            <div className="w-1 h-2 bg-royalGold rounded-full"></div>
-          </div>
-        </div>
+
       </section>
 
       {/* Services Overview */}
