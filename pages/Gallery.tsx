@@ -14,7 +14,7 @@ const Gallery: React.FC = () => {
     { id: 5, category: 'restaurant', url: 'https://images.unsplash.com/photo-1743674453123-93356ade2891?auto=format&fit=crop&w=1000&q=80', title: 'Gourmet Dish' },
     { id: 6, category: 'event', url: 'https://images.unsplash.com/photo-1720944519195-76650ee46844?auto=format&fit=crop&w=1000&q=80', title: 'Wedding Ceremony' },
     { id: 7, category: 'banquet', url: 'https://images.unsplash.com/photo-1780304264486-c46ce6344963?auto=format&fit=crop&w=1000&q=80', title: 'Stage Setup' },
-    { id: 8, category: 'restaurant', url: 'https://images.unsplash.com/photo-1766812782166-e243111f703d?auto=format&fit=crop&w=1000&q=80', title: 'VIP Room' },
+    { id: 8, category: 'restaurant', url: 'https://images.unsplash.com/photo-1702814160779-4a88cfb330c7?auto=format&fit=crop&w=1000&q=80', title: 'VIP Room' },
     { id: 9, category: 'event', url: 'https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1000&q=80', title: 'Outdoor Buffet' },
   ];
 
