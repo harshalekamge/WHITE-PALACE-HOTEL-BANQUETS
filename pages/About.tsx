@@ -24,7 +24,7 @@ const About: React.FC = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div className="rounded-2xl overflow-hidden shadow-xl">
-              <img src="https://picsum.photos/id/201/800/800" alt="Hotel Interior" className="w-full h-auto hover:scale-105 transition-transform duration-1000" />
+              <img src="https://images.unsplash.com/photo-1742844552193-2fd3425cd26d?auto=format&fit=crop&w=1000&q=80" alt="Hotel Interior" className="w-full h-auto hover:scale-105 transition-transform duration-1000" />
             </div>
             <div className="space-y-8">
               <div>

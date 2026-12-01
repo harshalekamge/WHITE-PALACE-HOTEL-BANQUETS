@@ -9,14 +9,14 @@ const Banquets: React.FC = () => {
       name: "The Pavilion Hall",
       capacity: "Up to 500 Guests",
       features: ["Grand Stage", "Central Air Conditioning", "Mood Lighting", "Spacious Dance Floor"],
-      image: "https://picsum.photos/id/652/800/600",
+      image: "https://images.unsplash.com/photo-1783314867628-220ab03cac99?auto=format&fit=crop&w=1000&q=80",
       description: "Our signature hall designed for grand weddings and corporate galas. Experience unparalleled luxury and space."
     },
     {
       name: "The Garden Pavilion",
       capacity: "Up to 200 Guests",
       features: ["Semi-Outdoor Setting", "Natural Ventilation", "Garden Views", "Ideal for Homecoming"],
-      image: "https://picsum.photos/id/447/800/600",
+      image: "https://images.unsplash.com/photo-1792409446546-16b63ef9db05?auto=format&fit=crop&w=1000&q=80",
       description: "Perfect for intimate gatherings, pre-wedding functions, and relaxed receptions with a touch of nature."
     }
   ];
@@ -25,7 +25,7 @@ const Banquets: React.FC = () => {
     <div className="pt-24 fade-in">
       {/* Hero */}
       <div className="relative h-[40vh] bg-midnight overflow-hidden">
-        <img src="https://picsum.photos/id/296/1920/600" className="w-full h-full object-cover opacity-50" />
+        <img src="https://images.unsplash.com/photo-1763429338698-439aa108e7fb?auto=format&fit=crop&w=1920&q=80" alt="Banquet hall set for an event" className="w-full h-full object-cover opacity-50" />
         <div className="absolute inset-0 flex flex-col items-center justify-center text-white">
           <h1 className="font-serif text-5xl font-bold mb-4">Banquet & Events</h1>
           <p className="text-royalGold tracking-widest uppercase font-semibold">Exquisite Venues for your Special Day</p>

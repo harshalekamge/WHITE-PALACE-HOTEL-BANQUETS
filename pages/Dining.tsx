@@ -6,7 +6,7 @@ const Dining: React.FC = () => {
   return (
     <div className="pt-24 fade-in">
       <div className="relative h-[40vh] bg-deepCharcoal overflow-hidden">
-        <img src="https://picsum.photos/id/493/1920/600" className="w-full h-full object-cover opacity-60" />
+        <img src="https://images.unsplash.com/photo-1775480462508-373a4f259049?auto=format&fit=crop&w=1920&q=80" alt="Family restaurant dining area" className="w-full h-full object-cover opacity-60" />
         <div className="absolute inset-0 flex flex-col items-center justify-center text-white">
           <h1 className="font-serif text-5xl font-bold mb-4">Dining & Restaurant</h1>
           <p className="text-royalGold tracking-widest uppercase font-semibold">A Celebration of Flavors</p>
@@ -28,14 +28,14 @@ const Dining: React.FC = () => {
               </div>
             </div>
             <div className="grid grid-cols-2 gap-4">
-              <img src="https://picsum.photos/id/429/400/400" className="rounded-lg shadow-md" />
-              <img src="https://picsum.photos/id/292/400/400" className="rounded-lg shadow-md" />
+              <img src="https://images.unsplash.com/photo-1743525700011-afac212694d7?auto=format&fit=crop&w=600&q=80" alt="Sri Lankan curries" className="rounded-lg shadow-md" />
+              <img src="https://images.unsplash.com/photo-1742281095661-29de44440bb6?auto=format&fit=crop&w=600&q=80" alt="Sri Lankan breakfast platters" className="rounded-lg shadow-md" />
             </div>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div className="order-2 md:order-1">
-              <img src="https://picsum.photos/id/111/800/600" className="rounded-2xl shadow-2xl" />
+              <img src="https://images.unsplash.com/photo-1769638913500-4a0b6ac4561a?auto=format&fit=crop&w=1000&q=80" alt="Private dining room" className="rounded-2xl shadow-2xl" />
             </div>
             <div className="space-y-6 order-1 md:order-2">
               <h3 className="text-3xl font-serif font-bold text-deepCharcoal">VIP Dine-in Rooms</h3>

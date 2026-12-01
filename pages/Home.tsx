@@ -64,7 +64,7 @@ const Home: React.FC = () => {
               {
                 title: "Exquisite Dining",
                 desc: "From family gatherings to VIP private dining, enjoy a culinary journey like no other.",
-                img: "https://picsum.photos/id/42/800/600",
+                img: "https://images.unsplash.com/photo-1742281095650-dd3c50c08772?auto=format&fit=crop&w=900&q=80",
                 link: "/dining"
               },
               {
@@ -144,7 +144,7 @@ const Home: React.FC = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 bg-[url('https://picsum.photos/id/324/1920/1080')] bg-fixed bg-cover relative">
+      <section className="py-24 bg-[url('https://images.unsplash.com/photo-1768851142332-75f3d1b47452?auto=format&fit=crop&w=1920&q=80')] bg-fixed bg-cover relative">
         <div className="absolute inset-0 bg-deepCharcoal/80"></div>
         <div className="container mx-auto px-4 relative z-10 text-center text-white">
           <h2 className="font-serif text-4xl md:text-6xl font-bold mb-8">Ready to Start Planning?</h2>
